@@ -1,5 +1,6 @@
 **[[Home]]**
 
+- [[Getting Started]]
 - [[The Format]]
 - [[How It Works]]
 - [[Verification Contract]]
@@ -7,4 +8,4 @@
 - [[Design Decisions]]
 - [[Inspiration]]
 
-[Website](https://albz.it/themis/) · [Repository](https://github.com/AlbertoBarrago/themis)
+[Website](https://albz.it/themis/) · [Repository](https://github.com/AlbertoBarrago/themis) · [Run report](https://github.com/AlbertoBarrago/themis/issues/new?template=run-report.yml)

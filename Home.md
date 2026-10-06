@@ -21,6 +21,7 @@ convergence**:
 
 | Page | What you will find |
 | --- | --- |
+| [[Getting Started]] | A ten-minute walkthrough with a ready-made spec: start here |
 | [[The Format]] | How a `spec.md` is written: frontmatter, decisions, acceptance criteria |
 | [[How It Works]] | The full loop: plan, tests, run, review, merge, retro, and the three human gates |
 | [[Verification Contract]] | The verifier, the guard, the lock and the exit codes |
@@ -33,4 +34,5 @@ convergence**:
 - Website: <https://albz.it/themis/>
 - Normative format: [`SPEC_FORMAT.md`](https://github.com/AlbertoBarrago/themis/blob/main/SPEC_FORMAT.md)
 - Complete example: [`examples/webhook-service/spec.md`](https://github.com/AlbertoBarrago/themis/blob/main/examples/webhook-service/spec.md)
+- Tried it? [Send a run report](https://github.com/AlbertoBarrago/themis/issues/new?template=run-report.yml) · Questions: [Discussions](https://github.com/AlbertoBarrago/themis/discussions)
 - License: MIT
