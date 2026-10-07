@@ -115,6 +115,32 @@ the evidence from the run; review the diff, then `themis approve retro` and comm
 
 ## 8. Now try your own spec
 
+Start from a skeleton instead of a blank file:
+
+```sh
+mkdir my-project && cd my-project && git init -b main
+themis new
+```
+
+```
+Title [my-project]: Tic-Tac-Toe engine
+One-line summary (optional): A pure game engine for two players on a 3x3 board.
+Verify steps [typecheck, lint, unit, acceptance]:
+Max iterations per criterion [3]:
+Criteria run in parallel [2]:
+Acceptance criteria, one per line; an empty title ends the list.
+AC-1 title: Starts an empty game
+AC-2 title: Plays alternating moves
+AC-2 depends on (e.g. AC-1, AC-2; empty for none): AC-1
+AC-3 title:
+wrote spec.md (2 acceptance criteria)
+```
+
+An empty answer takes the default in brackets. The result passes `themis check`; replace every
+`<...>` placeholder (summary, decisions, Given / When / Then) before `themis plan`, or the
+planner will ask about them. Without a terminal, or with `--yes`, it writes the skeleton with
+the defaults.
+
 The quality of a run depends mostly on the spec:
 
 - Make the **decisions** fix everything the tests touch: module paths and signatures,

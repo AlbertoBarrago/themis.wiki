@@ -17,10 +17,10 @@ runtime dependency has one.
 | [0009](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0009-claude-code-adapter.md) | Claude Code adapter: the `claude -p` contract |
 | [0010](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0010-plan-and-tasks-file.md) | `themis plan`, `approve plan` and `.themis/tasks.json` |
 | [0011](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0011-acceptance-tests-and-lock.md) | `themis tests`, `approve tests` and the lock |
-| [0012](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0012-rename-to-themis.md) | Rename: Ordito becomes Themis |
 | [0013](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0013-run-in-lima-vm.md) | `themis run` and execution in a dedicated Lima VM |
 | [0014](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0014-worktrees-review-parallelism.md) | Worktrees, reviewer, parallelism and resume |
 | [0015](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0015-status-and-retro.md) | `themis status`, `retro` and `approve retro` |
+| [0016](https://github.com/AlbertoBarrago/themis/blob/main/docs/decisions/0016-spec-wizard.md) | `themis new`: a spec skeleton with a terminal wizard |
 
 ## Principles behind them
 

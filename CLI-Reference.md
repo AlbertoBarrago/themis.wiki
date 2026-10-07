@@ -13,6 +13,7 @@ npm install && npm run build && npm link
 
 | Command | What it does |
 | --- | --- |
+| `themis new [spec] [--yes] [--force]` | Writes a spec skeleton (default `spec.md`) that passes `themis check`, with `<...>` placeholders to fill in. In a terminal a short wizard asks for the title, the verify steps, the limits and the criteria with their dependencies; without one, or with `--yes`, it uses the defaults. Refuses to overwrite unless `--force`. |
 | `themis check [spec] [--json]` | Validates a spec; every diagnostic has a line, a column, a stable code and, for frontmatter, the field path. |
 | `themis init [--spec <path>] [--executor local\|lima] [--force] [--skip-install]` | Scaffolds an empty folder (or checks an existing project) and generates `.themis/` and the agent protections. |
 | `themis plan [--spec <path>] [--force]` | Planner agent, no tools, structured output, validated against the spec. |
@@ -31,7 +32,8 @@ Common options: `--spec <path>` (default `spec.md`), `--agent <name>` (default `
 
 ```sh
 mkdir greeter && cd greeter && git init -b main
-$EDITOR spec.md
+themis new                          # wizard: title, verify steps, limits, criteria
+$EDITOR spec.md                     # replace the <...> placeholders
 
 themis check
 themis init
